@@ -1,0 +1,22 @@
+[
+    {
+        "nombre":"Wild Proyect",
+        "artista":"Jordi Wild",
+        "imagen": "jordi.jfif"
+    },
+    {
+        "nombre":"Nadie sabe nada",
+        "artista":"Andreu Buenafuente",
+        "imagen": "nadiesabenada.jpg"
+    },
+    {
+        "nombre":"Joe Rogan Experience",
+        "artista":"Joe Rogan",
+        "imagen": "joerogan.jfif"
+    },
+    {
+        "nombre":"Crime Junkie",
+        "artista":"Ashley Flowers",
+        "imagen": "crimejunkie.jpg"
+    }
+]

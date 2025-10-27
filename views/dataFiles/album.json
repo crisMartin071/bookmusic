@@ -1,0 +1,27 @@
+[
+    {
+        "nombre":"Ready to die",
+        "artista":"B.I.G.G.I.E",
+        "imagen": "biggieL.jpg"
+    },
+    {
+        "nombre":"Final Warming",
+        "artista":"21 Savage",
+        "imagen": "21savage.jpg"
+    },
+    {
+        "nombre":"DS2",
+        "artista":"Future",
+        "imagen": "DS2_by_Future.jpg"
+    },
+    {
+        "nombre":"The Carter II",
+        "artista":"Lil Wayne",
+        "imagen": "carter2.jpg"
+    },
+    {
+        "nombre":"Meteora",
+        "artista":"Linkin Park",
+        "imagen": "Linkin_Park_Meteora_Album_Cover.jpg"
+    }
+]

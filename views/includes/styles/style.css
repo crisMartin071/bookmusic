@@ -1,0 +1,320 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #02171e;
+    color: #2bc8ed;
+    display: grid;
+    grid-template-columns: repeat(6,200px);
+    grid-template-rows: repeat(10, 150px);
+    padding-left: 40px;
+    padding-top: 40px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+header{
+    grid-row: 1/4;
+    grid-column: 1/-1;
+    position: relative;
+    border-radius: 20px;
+}
+
+header #portada{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    border-radius: 20px;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 2;
+}
+
+header #icono{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 3;
+}
+
+nav{
+    grid-row: 4;
+    grid-column: 1/-1;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #02171e;
+    background-color: #2bc8ed;
+    height: 50px;
+    border-radius: 40px;
+    margin-top: 30px;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style-type: none;
+    width: 100%;
+}
+
+nav ul a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+#formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    grid-row: 5/11;
+    grid-column: 2/-1;
+}
+
+#formulario form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #2bc8ed;
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 15px;
+}
+
+#formulario form div{
+    display: flex;
+    flex-direction: row;
+}
+
+#formulario form div div{
+    display: flex;
+    flex-direction: column;
+}
+
+#formulario form div div label{
+    font-size: 15px;
+    text-align: center;
+}
+
+#formulario form div div input{
+    width: 100px;
+}
+
+#formulario form input{
+    margin: 10px;
+    width: 220px;
+}
+
+#cajaResultado{
+    border: 1px solid #2bc8ed;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    width: 82%;
+    margin-top: 30px;
+}
+
+#generador{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-column: 2/-1;
+}
+
+#generador form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#generador form *{
+    margin: 5px;
+}
+
+#generador form input{
+    width: 100px;
+}
+
+#generador table{
+    border: 1px solid #2bc8ed;
+    width: 80%;
+    text-align: center;
+    margin-top: 30px;
+    border-collapse: collapse;
+}
+
+#generador table th{
+    border-bottom: 1px solid #2bc8ed;
+    border-right: 1px solid #2bc8ed;
+    width: 25%;
+    padding: 5px;
+}
+
+#generador table td{
+    border-bottom: 1px solid #2bc8ed;
+    border-right: 1px solid #2bc8ed;
+    padding: 5px;
+}
+
+#mostrador{
+    display: flex;
+    flex-direction: column;
+}
+
+#mostrador div{
+    display: flex;
+    flex-direction: row;
+}
+
+#mostrador div #informacion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0px;
+    margin-left: 120px;
+    margin-right: 30px;
+    border: 1px solid #2bc8ed;
+    padding: 10px;
+    height: 70%;
+}
+#mostrador div #informacion div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 80%;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+#mostrador div #informacion img{
+    width: 200px;
+    height: 200px;
+}
+
+#planes table{
+    text-align: center;
+    border: 1px solid #2bc8ed;
+    border-collapse: collapse;
+}
+
+#planes table th{
+    text-align: center;
+    border: 1px solid #2bc8ed;
+    padding: 10px;
+}
+
+#planes table td{
+    text-align: center;
+    border: 1px solid #2bc8ed;
+    padding: 10px;
+}
+
+a{
+    color:white;
+}
+
+main{
+    grid-row: 5/12;
+    grid-column: 2/-1;
+    margin-left: 50px;
+}
+
+main h3{
+    font-size: 20px;
+}
+
+article{
+    display: flex;
+    flex-direction: row;
+}
+
+article .tarjeta{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: #2bc8ed;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.tarjeta img{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.tarjeta h1{
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+}
+
+.tarjeta p{
+    width: 100%;
+    font-size: 11px;
+    text-align: center;
+}
+
+aside{
+    grid-row: 5/8;
+    grid-column: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+    padding-top: 20px;
+}
+
+aside h4{
+    font-size: 20px;
+}
+
+aside img{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    border: 1px solid #2bc8ed
+}
+
+footer{
+    grid-row: auto;
+    grid-column: 1/-1;
+    display: flex;
+    flex-direction: row;
+    background-color: #2bc8ed;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    margin-top: 35px;
+}
+
+footer p{
+    width: 60%;  
+    text-align: center; 
+    margin-top: -10px;
+}

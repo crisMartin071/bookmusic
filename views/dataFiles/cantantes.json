@@ -1,0 +1,22 @@
+[
+    {
+        "nombre":"Dua Lipa",
+        "imagen": "dualipa.jfif"
+    },
+    {
+        "nombre":"Kendrick Lamar",
+        "imagen": "KL.jfif"
+    },
+    {
+        "nombre":"Beyoncé",
+        "imagen": "beyonce.jfif"
+    },
+    {
+        "nombre":"The Weekend",
+        "imagen": "weekend.jfif"
+    },
+    {
+        "nombre":"David Guetta",
+        "imagen": "davidguetta.jfif"
+    }
+]

@@ -1,0 +1,27 @@
+[
+    {
+        "nombre":"Headlines",
+        "artista":"Drake",
+        "imagen": "headlines.jpg"
+    },
+    {
+        "nombre":"Monster",
+        "artista":"Eminem ft(Rihanna)",
+        "imagen": "monsterRihanna.jfif"
+    },
+    {
+        "nombre":"Lollipop",
+        "artista":"Lil Wayne",
+        "imagen": "lollipop.jpg"
+    },
+    {
+        "nombre":"One dance",
+        "artista":"Drake",
+        "imagen": "onedance.jpg"
+    },
+    {
+        "nombre":"In the end",
+        "artista":"Linkin Park",
+        "imagen": "intheend.jpg"
+    }
+]

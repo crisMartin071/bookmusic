@@ -1,0 +1,265 @@
+[
+    {
+        "codigo": "cod-12345",
+        "fechaAlta": "2025-10-26",
+        "fechaBaja": "2025-10-27",
+        "usuario": "pepe",
+        "email": "cmarmar405@g.educaand.es",
+        "tarifaBase": "11",
+        "maxRebaja": "1",
+        "tarifas": [
+            {
+                "numeroDelMes": 1,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 2,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 3,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 4,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 5,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 6,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 7,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 8,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 9,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 10,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 11,
+                "precioMensual": 11,
+                "precioAnual": 132
+            },
+            {
+                "numeroDelMes": 12,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 13,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 14,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 15,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 16,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 17,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 18,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 19,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 20,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 21,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 22,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 23,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            },
+            {
+                "numeroDelMes": 24,
+                "precioMensual": 10.89,
+                "precioAnual": 130.68
+            }
+        ]
+    },
+    {
+        "codigo": "cod-54321",
+        "fechaAlta": "2025-10-26",
+        "fechaBaja": "2025-10-27",
+        "usuario": "pepe",
+        "email": "cmarmar405@g.educaand.es",
+        "imagen": "68fe8b6a9f7df.jpg",
+        "tarifaBase": "100",
+        "maxRebaja": "50",
+        "tarifas": [
+            {
+                "numeroDelMes": 1,
+                "precioMensual": 98,
+                "precioAnual": 1176
+            },
+            {
+                "numeroDelMes": 2,
+                "precioMensual": 96,
+                "precioAnual": 1152
+            },
+            {
+                "numeroDelMes": 3,
+                "precioMensual": 94,
+                "precioAnual": 1128
+            },
+            {
+                "numeroDelMes": 4,
+                "precioMensual": 92,
+                "precioAnual": 1104
+            },
+            {
+                "numeroDelMes": 5,
+                "precioMensual": 90,
+                "precioAnual": 1080
+            },
+            {
+                "numeroDelMes": 6,
+                "precioMensual": 87,
+                "precioAnual": 1044
+            },
+            {
+                "numeroDelMes": 7,
+                "precioMensual": 85,
+                "precioAnual": 1020
+            },
+            {
+                "numeroDelMes": 8,
+                "precioMensual": 83,
+                "precioAnual": 996
+            },
+            {
+                "numeroDelMes": 9,
+                "precioMensual": 81,
+                "precioAnual": 972
+            },
+            {
+                "numeroDelMes": 10,
+                "precioMensual": 79,
+                "precioAnual": 948
+            },
+            {
+                "numeroDelMes": 11,
+                "precioMensual": 77,
+                "precioAnual": 924
+            },
+            {
+                "numeroDelMes": 12,
+                "precioMensual": 75,
+                "precioAnual": 900
+            },
+            {
+                "numeroDelMes": 13,
+                "precioMensual": 73,
+                "precioAnual": 876
+            },
+            {
+                "numeroDelMes": 14,
+                "precioMensual": 71,
+                "precioAnual": 852
+            },
+            {
+                "numeroDelMes": 15,
+                "precioMensual": 69,
+                "precioAnual": 828
+            },
+            {
+                "numeroDelMes": 16,
+                "precioMensual": 67,
+                "precioAnual": 804
+            },
+            {
+                "numeroDelMes": 17,
+                "precioMensual": 65,
+                "precioAnual": 780
+            },
+            {
+                "numeroDelMes": 18,
+                "precioMensual": 62,
+                "precioAnual": 744
+            },
+            {
+                "numeroDelMes": 19,
+                "precioMensual": 60,
+                "precioAnual": 720
+            },
+            {
+                "numeroDelMes": 20,
+                "precioMensual": 58,
+                "precioAnual": 696
+            },
+            {
+                "numeroDelMes": 21,
+                "precioMensual": 56,
+                "precioAnual": 672
+            },
+            {
+                "numeroDelMes": 22,
+                "precioMensual": 54,
+                "precioAnual": 648
+            },
+            {
+                "numeroDelMes": 23,
+                "precioMensual": 52,
+                "precioAnual": 624
+            },
+            {
+                "numeroDelMes": 24,
+                "precioMensual": 50,
+                "precioAnual": 600
+            }
+        ]
+    }
+]
